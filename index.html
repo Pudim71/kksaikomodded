@@ -2,29 +2,213 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>KkSaiko Modded</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KkSaiko Hacker Game</title>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+
+<script>
+  const CONFIG = {
+    nome: "KkSaiko Hacker Game",
+    liberaEm: 1798326000,
+    linkDoJogo: "https://www.roblox.com/pt/games/99394511361344/KkSaiko-Modded-Game",
+
+    thumbAntes: "https://tr.rbxcdn.com/180DAY-5ad9c758ed3f5d0eb9bbc62be9778cfd/768/432/Image/Webp/noFilter",
+    thumbDepois: "https://tr.rbxcdn.com/180DAY-5ad9c758ed3f5d0eb9bbc62be9778cfd/768/432/Image/Webp/noFilter",
+
+    textoAntes: "new experience",
+    textoDepois: "available now",
+    textoBotao: "PLAY NOW"
+  };
+</script>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{background:#050505;color:#e5e5e5;font-family:Inter,system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;padding:24px;transition:background .6s ease}body.day{background:#0e0e12}.wrap{width:100%;max-width:680px;text-align:center}img{width:100%;border-radius:8px;display:block;margin-bottom:32px;border:1px solid #222}h1{font-family:Bungee,sans-serif;font-size:clamp(1.9rem,5.5vw,2.8rem);color:#fff;margin-bottom:8px;letter-spacing:1px}.sub{font-size:.95rem;color:#666;margin-bottom:40px;letter-spacing:1px}.timer{display:flex;justify-content:center;gap:28px;flex-wrap:wrap}.block{min-width:72px}.num{font-family:Bungee,sans-serif;font-size:clamp(2.6rem,9vw,4.2rem);color:#fff;line-height:1}.label{font-size:.72rem;color:#555;text-transform:uppercase;letter-spacing:2px;margin-top:8px}.play-btn{display:none;margin-top:36px;text-decoration:none;background:#fff;color:#000;font-family:Bungee,sans-serif;font-size:1.15rem;padding:16px 42px;border-radius:6px;letter-spacing:1px;transition:transform .15s ease,background .15s ease}.play-btn:hover{background:#e0e0e0;transform:scale(1.04)}.mode{position:fixed;top:18px;right:18px;font-size:.75rem;color:#444;letter-spacing:1px;text-transform:uppercase}@media(max-width:480px){.timer{gap:16px}.block{min-width:60px}}
+  :root {
+    --fundo-noite: #050505;
+    --fundo-dia: #0e0e12;
+    --texto: #ffffff;
+    --texto-fraco: #8a8a8a;
+    --botao: #ffffff;
+    --texto-botao: #000000;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--fundo-noite);
+    color: var(--texto);
+    font-family: Inter, system-ui, sans-serif;
+    transition: background 0.6s ease;
+  }
+
+  body.dia {
+    background: var(--fundo-dia);
+  }
+
+  main {
+    width: 100%;
+    max-width: 680px;
+    text-align: center;
+  }
+
+  .thumb {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin-bottom: 32px;
+    border: 1px solid #222;
+    border-radius: 8px;
+  }
+
+  h1 {
+    margin-bottom: 8px;
+    font-family: Bungee, sans-serif;
+    font-size: clamp(1.7rem, 5.5vw, 2.7rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: 1px;
+  }
+
+  .subtitulo {
+    margin-bottom: 40px;
+    color: var(--texto-fraco);
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+  }
+
+  .timer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+  }
+
+  .bloco {
+    min-width: 72px;
+  }
+
+  .numero {
+    font-family: Bungee, sans-serif;
+    font-size: clamp(2.6rem, 9vw, 4.2rem);
+    line-height: 1;
+  }
+
+  .legenda {
+    margin-top: 8px;
+    color: var(--texto-fraco);
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .botao {
+    display: inline-block;
+    padding: 16px 42px;
+    border-radius: 6px;
+    background: var(--botao);
+    color: var(--texto-botao);
+    font-family: Bungee, sans-serif;
+    font-size: 1.15rem;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: transform 0.15s ease;
+  }
+
+  .botao:hover {
+    transform: scale(1.04);
+  }
+
+  .modo {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    color: var(--texto-fraco);
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  @media (max-width: 480px) {
+    .timer {
+      gap: 14px;
+    }
+
+    .bloco {
+      min-width: 60px;
+    }
+  }
 </style>
 </head>
+
 <body>
-<div class="mode" id="m0"></div>
-<div class="wrap">
-<img id="i0" src="" alt="">
-<h1>KkSaiko Modded</h1>
-<div class="sub" id="s0"></div>
-<div class="timer" id="t0">
-<div class="block"><div class="num" id="d0">0</div><div class="label">days</div></div>
-<div class="block"><div class="num" id="h0">00</div><div class="label">hours</div></div>
-<div class="block"><div class="num" id="m1">00</div><div class="label">min</div></div>
-<div class="block"><div class="num" id="s1">00</div><div class="label">sec</div></div>
-</div>
-<a href="" class="play-btn" id="p0" target="_blank">PLAY NOW</a>
-</div>
-<script>
-(function(){var _0=['bmV3IGV4cGVyaWVuY2U=','YXZhaWxhYmxlIG5vdw==','ZGF5','bmlnaHQ=','aHR0cHM6Ly90ci5yYnhjZG4uY29tLzE4MERBWS05NDJmNzBmOTY3MWNhMTdhZjQ0NDFkM2FhMTU5OGFjZC83NjgvNDMyL0ltYWdlL1BuZy9ub0ZpbHRlcg==','aHR0cHM6Ly90ci5yYnhjZG4uY29tLzE4MERBWS0zODNjYjkzZWVhMGMxYTJjYTk5MDFjNWYwMjEwOGU1ZS83NjgvNDMyL0ltYWdlL1dlYnAvbm9GaWx0ZXI=','aHR0cHM6Ly93d3cucm9ibG94LmNvbS9wdC9nYW1lcy85OTM5NDUxMTM2MTM0NC9La1NhaWtvLU1vZGRlZC1HYW1l'];function _d(s){return atob(s)}var e=1794089400*1e3,a=_d(_0[4]),b=_d(_0[5]),c=_d(_0[6]),f=_d(_0[0]),g=_d(_0[1]),h=_d(_0[2]),i=_d(_0[3]);document.getElementById('i0').src=a;document.getElementById('s0').textContent=f;document.getElementById('p0').href=c;function u(){var k=new Date().getHours(),l=k>=6&&k<18;document.body.classList.toggle('day',l);document.getElementById('m0').textContent=l?h:i}function v(){var n=Date.now(),t=Math.max(0,e-n);if(t<=0){document.getElementById('t0').style.display='none';document.getElementById('s0').textContent=g;document.getElementById('i0').src=b;document.getElementById('p0').style.display='inline-block';return}var d=Math.floor(t/864e5);t%=864e5;var o=Math.floor(t/36e5);t%=36e5;var p=Math.floor(t/6e4);t%=6e4;var q=Math.floor(t/1e3);document.getElementById('d0').textContent=d;document.getElementById('h0').textContent=String(o).padStart(2,'0');document.getElementById('m1').textContent=String(p).padStart(2,'0');document.getElementById('s1').textContent=String(q).padStart(2,'0')}u();v();setInterval(v,1e3);setInterval(u,6e4)})();
-</script>
+  <div class="modo" id="modo"></div>
+
+  <main>
+    <img class="thumb" id="thumb" alt="">
+    <h1 id="nome"></h1>
+    <p class="subtitulo" id="subtitulo"></p>
+
+    <div class="timer" id="timer">
+      <div class="bloco"><div class="numero" id="dias">0</div><div class="legenda">days</div></div>
+      <div class="bloco"><div class="numero" id="horas">00</div><div class="legenda">hours</div></div>
+      <div class="bloco"><div class="numero" id="minutos">00</div><div class="legenda">min</div></div>
+      <div class="bloco"><div class="numero" id="segundos">00</div><div class="legenda">sec</div></div>
+    </div>
+
+    <a class="botao" id="botao" target="_blank" rel="noopener" hidden></a>
+  </main>
+
+  <script>
+    const elemento = (id) => document.getElementById(id);
+    const doisDigitos = (numero) => String(numero).padStart(2, "0");
+    let liberadoAntes = null;
+
+    function mostrarEstado(liberado) {
+      elemento("timer").hidden = liberado;
+      elemento("botao").hidden = !liberado;
+      elemento("subtitulo").textContent = liberado ? CONFIG.textoDepois : CONFIG.textoAntes;
+      elemento("thumb").src = liberado ? CONFIG.thumbDepois : CONFIG.thumbAntes;
+    }
+
+    function atualizar() {
+      const hora = new Date().getHours();
+      const dia = hora >= 6 && hora < 18;
+      document.body.classList.toggle("dia", dia);
+      elemento("modo").textContent = dia ? "day" : "night";
+
+      const falta = Math.max(0, CONFIG.liberaEm - Math.floor(Date.now() / 1000));
+      const liberado = falta === 0;
+      if (liberado !== liberadoAntes) {
+        liberadoAntes = liberado;
+        mostrarEstado(liberado);
+      }
+
+      elemento("dias").textContent = Math.floor(falta / 86400);
+      elemento("horas").textContent = doisDigitos(Math.floor(falta / 3600) % 24);
+      elemento("minutos").textContent = doisDigitos(Math.floor(falta / 60) % 60);
+      elemento("segundos").textContent = doisDigitos(falta % 60);
+    }
+
+    document.title = CONFIG.nome;
+    elemento("nome").textContent = CONFIG.nome;
+    elemento("thumb").alt = CONFIG.nome;
+    elemento("botao").textContent = CONFIG.textoBotao;
+    elemento("botao").href = CONFIG.linkDoJogo;
+
+    atualizar();
+    setInterval(atualizar, 1000);
+  </script>
 </body>
 </html>
